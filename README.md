@@ -1,7 +1,6 @@
 ## Testing Units
-Assignment 1: 
 
-**Requirements
+*Requirements*
 
 Write a unit test suite for each of two different Python programs. 
 
@@ -18,7 +17,7 @@ A test case is something like 'test set_radius' and each test case will have a n
 
 * Each test case should test a specific aspect of a specific unit of the program. Each test case should consist of 1-5 assertions. Use a variety of different types of assertions throughout your test cases.
 
-**Commentary:
+*Commentary*
 
 This assignment asks the students to look at some python code, and write unit tests for 
 each unit in the code. circle.py and calc.py are examples. calc.py is usually used in the lecture
@@ -26,7 +25,8 @@ to show how to do it. Even though the functions are very simple and straightforw
 of test cases that need to be visited. Divide is an especially good one because it has a case that causes divide
 by 0 error. Note that you can have successful unit tests and still have buggy code. 
 
-## Code Coverage
+*Code Coverage*
+
 Its also a good idea to use the code coverage tool to ensure that all the code has been tested.
 pip install coverage
 
